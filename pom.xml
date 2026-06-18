@@ -1,0 +1,9 @@
+<project>
+  <modelVersion>4.0.0</modelVersion>
+  <groupId>test</groupId>
+  <artifactId>hello-java-25</artifactId>
+  <version>1.0</version>
+  <properties>
+    <java.version>25</java.version>
+  </properties>
+</project>
